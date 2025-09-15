@@ -1,0 +1,107 @@
+D:\A\Ghib_Denisa\L1_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.csprojAssemblyReference.cache
+D:\A\Ghib_Denisa\L1_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.Form1.resources
+D:\A\Ghib_Denisa\L1_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.Properties.Resources.resources
+D:\A\Ghib_Denisa\L1_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.csproj.GenerateResource.cache
+D:\A\Ghib_Denisa\L1_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.csproj.CoreCompileInputs.cache
+D:\A\Ghib_Denisa\L1_Ghib_Denisa\L1_Ghib_Denisa\bin\Debug\L1_Ghib_Denisa.exe.config
+D:\A\Ghib_Denisa\L1_Ghib_Denisa\L1_Ghib_Denisa\bin\Debug\L1_Ghib_Denisa.exe
+D:\A\Ghib_Denisa\L1_Ghib_Denisa\L1_Ghib_Denisa\bin\Debug\L1_Ghib_Denisa.pdb
+D:\A\Ghib_Denisa\L1_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.exe
+D:\A\Ghib_Denisa\L1_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.pdb
+C:\Users\Deni\Documents\Proiecte\visual studio\L1_Ghib_Denisa 2\L1_Ghib_Denisa\bin\Debug\L1_Ghib_Denisa.exe.config
+C:\Users\Deni\Documents\Proiecte\visual studio\L1_Ghib_Denisa 2\L1_Ghib_Denisa\bin\Debug\L1_Ghib_Denisa.exe
+C:\Users\Deni\Documents\Proiecte\visual studio\L1_Ghib_Denisa 2\L1_Ghib_Denisa\bin\Debug\L1_Ghib_Denisa.pdb
+C:\Users\Deni\Documents\Proiecte\visual studio\L1_Ghib_Denisa 2\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.csprojAssemblyReference.cache
+C:\Users\Deni\Documents\Proiecte\visual studio\L1_Ghib_Denisa 2\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.Form1.resources
+C:\Users\Deni\Documents\Proiecte\visual studio\L1_Ghib_Denisa 2\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.Properties.Resources.resources
+C:\Users\Deni\Documents\Proiecte\visual studio\L1_Ghib_Denisa 2\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.csproj.GenerateResource.cache
+C:\Users\Deni\Documents\Proiecte\visual studio\L1_Ghib_Denisa 2\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.csproj.CoreCompileInputs.cache
+C:\Users\Deni\Documents\Proiecte\visual studio\L1_Ghib_Denisa 2\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.exe
+C:\Users\Deni\Documents\Proiecte\visual studio\L1_Ghib_Denisa 2\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.pdb
+C:\Users\Deni\Documents\proiecte\visual studio\L1_Ghib_Denisa\L1_Ghib_Denisa\bin\Debug\L1_Ghib_Denisa.exe.config
+C:\Users\Deni\Documents\proiecte\visual studio\L1_Ghib_Denisa\L1_Ghib_Denisa\bin\Debug\L1_Ghib_Denisa.exe
+C:\Users\Deni\Documents\proiecte\visual studio\L1_Ghib_Denisa\L1_Ghib_Denisa\bin\Debug\L1_Ghib_Denisa.pdb
+C:\Users\Deni\Documents\proiecte\visual studio\L1_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.csprojAssemblyReference.cache
+C:\Users\Deni\Documents\proiecte\visual studio\L1_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.Form1.resources
+C:\Users\Deni\Documents\proiecte\visual studio\L1_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.Properties.Resources.resources
+C:\Users\Deni\Documents\proiecte\visual studio\L1_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.csproj.GenerateResource.cache
+C:\Users\Deni\Documents\proiecte\visual studio\L1_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.csproj.CoreCompileInputs.cache
+C:\Users\Deni\Documents\proiecte\visual studio\L1_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.exe
+C:\Users\Deni\Documents\proiecte\visual studio\L1_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.pdb
+C:\Users\Deni\Documents\proiecte\visual studio\LT_Ghib_Denisa\L1_Ghib_Denisa\bin\Debug\L1_Ghib_Denisa.exe.config
+C:\Users\Deni\Documents\proiecte\visual studio\LT_Ghib_Denisa\L1_Ghib_Denisa\bin\Debug\L1_Ghib_Denisa.exe
+C:\Users\Deni\Documents\proiecte\visual studio\LT_Ghib_Denisa\L1_Ghib_Denisa\bin\Debug\L1_Ghib_Denisa.pdb
+C:\Users\Deni\Documents\proiecte\visual studio\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.csprojAssemblyReference.cache
+C:\Users\Deni\Documents\proiecte\visual studio\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.Form1.resources
+C:\Users\Deni\Documents\proiecte\visual studio\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.Properties.Resources.resources
+C:\Users\Deni\Documents\proiecte\visual studio\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.csproj.GenerateResource.cache
+C:\Users\Deni\Documents\proiecte\visual studio\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.csproj.CoreCompileInputs.cache
+C:\Users\Deni\Documents\proiecte\visual studio\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.exe
+C:\Users\Deni\Documents\proiecte\visual studio\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.pdb
+C:\Users\Deni\Documents\proiecte\visual studio\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.Generic.resources
+F:\visualstudio\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.csprojAssemblyReference.cache
+F:\visualstudio\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.Form1.resources
+F:\visualstudio\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.Generic.resources
+F:\visualstudio\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.Properties.Resources.resources
+F:\visualstudio\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.csproj.GenerateResource.cache
+F:\visualstudio\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.csproj.CoreCompileInputs.cache
+F:\visualstudio\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.exe
+F:\visualstudio\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.pdb
+F:\visualstudio\LT_Ghib_Denisa\L1_Ghib_Denisa\bin\Debug\L1_Ghib_Denisa.exe.config
+F:\visualstudio\LT_Ghib_Denisa\L1_Ghib_Denisa\bin\Debug\L1_Ghib_Denisa.exe
+F:\visualstudio\LT_Ghib_Denisa\L1_Ghib_Denisa\bin\Debug\L1_Ghib_Denisa.pdb
+D:\visualstudio\LT_Ghib_Denisa\L1_Ghib_Denisa\bin\Debug\L1_Ghib_Denisa.exe.config
+D:\visualstudio\LT_Ghib_Denisa\L1_Ghib_Denisa\bin\Debug\L1_Ghib_Denisa.exe
+D:\visualstudio\LT_Ghib_Denisa\L1_Ghib_Denisa\bin\Debug\L1_Ghib_Denisa.pdb
+D:\visualstudio\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.csprojAssemblyReference.cache
+D:\visualstudio\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.Form1.resources
+D:\visualstudio\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.Generic.resources
+D:\visualstudio\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.Properties.Resources.resources
+D:\visualstudio\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.csproj.GenerateResource.cache
+D:\visualstudio\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.csproj.CoreCompileInputs.cache
+D:\visualstudio\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.exe
+D:\visualstudio\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.pdb
+C:\Users\Deni\Desktop\LT_Ghib_Denisa\L1_Ghib_Denisa\bin\Debug\L1_Ghib_Denisa.exe.config
+C:\Users\Deni\Desktop\LT_Ghib_Denisa\L1_Ghib_Denisa\bin\Debug\L1_Ghib_Denisa.exe
+C:\Users\Deni\Desktop\LT_Ghib_Denisa\L1_Ghib_Denisa\bin\Debug\L1_Ghib_Denisa.pdb
+C:\Users\Deni\Desktop\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.csprojAssemblyReference.cache
+C:\Users\Deni\Desktop\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.Form1.resources
+C:\Users\Deni\Desktop\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.Generic.resources
+C:\Users\Deni\Desktop\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.Properties.Resources.resources
+C:\Users\Deni\Desktop\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.csproj.GenerateResource.cache
+C:\Users\Deni\Desktop\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.csproj.CoreCompileInputs.cache
+C:\Users\Deni\Desktop\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.exe
+C:\Users\Deni\Desktop\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.pdb
+C:\Users\Deni\Desktop\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.Form2.resources
+F:\Atestat\LT_Ghib_Denisa\L1_Ghib_Denisa\bin\Debug\L1_Ghib_Denisa.exe.config
+F:\Atestat\LT_Ghib_Denisa\L1_Ghib_Denisa\bin\Debug\L1_Ghib_Denisa.exe
+F:\Atestat\LT_Ghib_Denisa\L1_Ghib_Denisa\bin\Debug\L1_Ghib_Denisa.pdb
+F:\Atestat\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.csprojAssemblyReference.cache
+F:\Atestat\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.Form1.resources
+F:\Atestat\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.Form2.resources
+F:\Atestat\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.Generic.resources
+F:\Atestat\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.Properties.Resources.resources
+F:\Atestat\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.csproj.GenerateResource.cache
+F:\Atestat\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.csproj.CoreCompileInputs.cache
+F:\Atestat\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.exe
+F:\Atestat\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.pdb
+C:\Users\Deni\Desktop\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.Form3.resources
+F:\Atestat\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.Form21.resources
+F:\Atestat\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.Form3.resources
+C:\Users\Deni\Desktop\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.castigator.resources
+C:\Users\Deni\Desktop\LT_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.pierdut.resources
+C:\Users\Deni\Documents\proiecte\Joc_atesat_Ghib_Denisa\L1_Ghib_Denisa\bin\Debug\L1_Ghib_Denisa.exe.config
+C:\Users\Deni\Documents\proiecte\Joc_atesat_Ghib_Denisa\L1_Ghib_Denisa\bin\Debug\L1_Ghib_Denisa.exe
+C:\Users\Deni\Documents\proiecte\Joc_atesat_Ghib_Denisa\L1_Ghib_Denisa\bin\Debug\L1_Ghib_Denisa.pdb
+C:\Users\Deni\Documents\proiecte\Joc_atesat_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.csprojAssemblyReference.cache
+C:\Users\Deni\Documents\proiecte\Joc_atesat_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.castigator.resources
+C:\Users\Deni\Documents\proiecte\Joc_atesat_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.Form1.resources
+C:\Users\Deni\Documents\proiecte\Joc_atesat_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.Form2.resources
+C:\Users\Deni\Documents\proiecte\Joc_atesat_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.Form3.resources
+C:\Users\Deni\Documents\proiecte\Joc_atesat_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.Generic.resources
+C:\Users\Deni\Documents\proiecte\Joc_atesat_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.pierdut.resources
+C:\Users\Deni\Documents\proiecte\Joc_atesat_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.Properties.Resources.resources
+C:\Users\Deni\Documents\proiecte\Joc_atesat_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.csproj.GenerateResource.cache
+C:\Users\Deni\Documents\proiecte\Joc_atesat_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.csproj.CoreCompileInputs.cache
+C:\Users\Deni\Documents\proiecte\Joc_atesat_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.exe
+C:\Users\Deni\Documents\proiecte\Joc_atesat_Ghib_Denisa\L1_Ghib_Denisa\obj\Debug\L1_Ghib_Denisa.pdb
